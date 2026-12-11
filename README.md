@@ -14,7 +14,6 @@ Nahrungsergänzungsmittel und individuelle Rezepturen spezialisiert hat.
 
 ## Funktionen der Website
 
-- Responsive Design für Desktop, Tablet und Smartphone [need to check]
 - Unternehmensvorstellung
 - Informationen zur Lohnherstellung
 - Informationen zur Qualität
