@@ -52,7 +52,7 @@ E-Mail: info@nutrimento.de
 
 ## Urheberrecht
 
-© 2026 Nutrimento. Alle Rechte vorbehalten. (Last modified: 14.12.2026)
+© 2026 Nutrimento. Alle Rechte vorbehalten. (Last modified: 15.12.2026)
 
 Die Inhalte, Bilder, Logos und Gestaltungselemente dieser
 Website dürfen ohne vorherige Genehmigung der jeweiligen
