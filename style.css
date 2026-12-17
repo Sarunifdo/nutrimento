@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&display=swap');
 :root{
     --green:#294c3b;
     --sage:#dce6d6;
@@ -72,6 +73,8 @@
     font-weight:700;
     color:#54735b
 }h1,h2,h3{
+    font-family: 'Cardo', Georgia, serif;
+    font-weight: 700;
     line-height:1.15
 }h1{
     font-size:clamp(44px,6vw,78px);
